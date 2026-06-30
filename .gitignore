@@ -1,0 +1,7 @@
+.venv/
+.venv-1/
+node_modules/
+*.txt
+*.lnk
+__pycache__/
+*.pyc

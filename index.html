@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AE-SemRL · Smart Rule System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@400;500&family=Sora:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-grid"></div>
+
+    <header class="site-header">
+        <div class="logo">
+            <span class="logo-mark">⬡</span>
+            <span class="logo-text">AE<em>-Sem</em>RL</span>
+        </div>
+        <nav class="nav-pills">
+            <span class="nav-pill active">Analyze</span>
+            <span class="nav-pill">Docs</span>
+            <span class="nav-pill">About</span>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-eyebrow">Association Rule Mining</div>
+            <h1 class="hero-title">Discover Hidden<br><em>Patterns in Data</em></h1>
+            <p class="hero-sub">Upload any CSV — financial, sales, basket, or general. Get semantically enriched association rules with actionable insights in seconds.</p>
+
+            <div class="upload-card" id="uploadCard">
+                <form id="uploadForm">
+                    <div class="drop-zone" id="dropZone">
+                        <div class="drop-icon">
+                            <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                                <rect width="40" height="40" rx="10" fill="currentColor" opacity="0.08"/>
+                                <path d="M20 10v14M14 16l6-6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M10 28h20" stroke="currentColor" stroke-width="2" stroke-linecap="round" opacity="0.5"/>
+                            </svg>
+                        </div>
+                        <input type="file" id="fileInput" accept=".csv" required>
+                        <p class="drop-label">Drop your CSV here or <span class="drop-link">browse</span></p>
+                        <p class="drop-hint">Supports: financial · sales/revenue · market basket · general numeric</p>
+                        <p class="drop-filename" id="dropFilename"></p>
+                    </div>
+                    <button type="submit" class="btn-primary" id="submitBtn">
+                        <span class="btn-icon">
+                            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M8 2l4 4H9v6H7V6H4l4-4z" fill="currentColor"/>
+                                <path d="M2 12v2h12v-2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" opacity="0.6"/>
+                            </svg>
+                        </span>
+                        Generate Rules
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <section id="outputSection" class="output-section hidden">
+            <div class="output-header">
+                <div class="output-meta" id="outputMeta"></div>
+                <button class="btn-ghost" id="resetBtn">← New Analysis</button>
+            </div>
+            <div id="output"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <span>AE-SemRL · Association Rule Engine with Semantic Enrichment</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
